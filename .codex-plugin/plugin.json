@@ -3,7 +3,7 @@
   "version": "1.3.0",
   "description": "Collect 1688 and PDD product images, text and direct MP4 with the user's existing Chrome session, then open a copyable sidebar.",
   "author": { "name": "xiaohuangzhengbang" },
-  "repository": "https://github.com/xiaohuangzhengbang/1688-mac-portable",
+  "repository": "https://github.com/xiaohuangzhengbang/1688-PDD-Material-Downloader",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
